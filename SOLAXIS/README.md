@@ -4,7 +4,7 @@ Dört ışık sensörüyle güneşin yönünü bulan ve güneş panelini iki ser
 
 ## Devre
 
-![Proteus devresi](img/devre.png)
+![Proteus devresi](SOLAXIS/img/solaxis.png)
 
 ## Çalışma mantığı
 
